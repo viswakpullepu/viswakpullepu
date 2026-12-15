@@ -14,11 +14,13 @@ I am **Vishwak Pullepu**, a computer science student and technology enthusiast w
 
 | Project | Description | Live | Source |
 |---|---|---|---|
-| **ThreatLens** | Real-time email forensics, MIME header inspection & MITRE ATT&CK triage (SIH Internal Hackathon Winner) | [Live](https://threatlens-sage.vercel.app) | [Repo](https://github.com/viswakpullepu/threatlens) |
+| **ThreatLens** | Real-time email forensics, MIME header inspection & MITRE ATT&CK triage (SIH Internal Hackathon Winner) | [Live](https://threatlens-gen.vercel.app/) | [Repo](https://github.com/viswakpullepu/threatlens) |
 | **ShinForTheWin** | Rank #1 Deep Q-Network RL bot at CSES NITW Technozion '26 Arcade Hackathon | — | [Repo](https://github.com/viswakpullepu/ShinForTheWin) |
 | **MailJury** | Multi-agent adversarial email risk courtroom (prosecutor, defender, judge agents) | [Live](https://wise-bell.vercel.app) | [Repo](https://github.com/viswakpullepu/mailjury) |
-| **Canarytoken** | Deception engineering honeytoken traps for breach & lateral-movement detection | [Live](https://vwww-instagram-puce.vercel.app) | [Repo](https://github.com/viswakpullepu/Canarytoken) |
-| **FileVerze** | 100% client-side WebAssembly file conversion & privacy toolkit | [Live](https://fileverze.vercel.app) | [Repo](https://github.com/viswakpullepu/fileverse-vibrant-sunset) |
+| **Canarytoken** | Deception engineering honeytoken traps for breach & lateral-movement detection | [Live](https://canarytoken.vercel.app/) | [Repo](https://github.com/viswakpullepu/Canarytoken) |
+| **FileVerze** | 100% client-side WebAssembly file conversion & privacy toolkit | [Live](https://fileverze.vercel.app/) | [Repo](https://github.com/viswakpullepu/FileVerse) |
+| **Real Magic 3D Concept** | Unofficial interactive 3D WebGL beverage can showcase | [Live](https://reddietcoke.vercel.app/) | [Repo](https://github.com/viswakpullepu/coca-cola-real-magic-3d) |
+| **Galaxy S25 Ultra Concept** | Unofficial interactive product showcase & motion concept | [Live](https://samsungs25.vercel.app/) | — |
 | **BOUU Music Player** | High-fidelity Web Audio DSP player (Android & Windows releases) | [Live](https://bouu-gamma.vercel.app) | [Releases](https://github.com/viswakpullepu/bouu-app) |
 | **CryptoKnights CVRCE** | Official CSE (Cybersecurity) student club hub at CVR College of Engineering | [Live](https://cryptoknights-base.vercel.app) | [Repo](https://github.com/viswakpullepu/cryptoknights-base) |
 | **3D Architectural Residence** | Interactive two-story Next.js + React Three Fiber portfolio residence | [Live](https://vishwaknaidu.vercel.app) | [Repo](https://github.com/viswakpullepu/Vishwak-Naidu-3D-Portfolio) |
